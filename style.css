@@ -1,0 +1,142 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    
+    height: 70px;
+    align-items: center;
+}
+a{
+    color: black;
+    text-decoration-line: none;
+    
+
+}
+nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.PART-1{
+    background-image: url(./9877548.jpg);
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: white;
+
+}
+.get{
+    width: 130px;
+    height: 40px;
+}
+.cart{
+    display: flex;
+    text-align: center;
+    gap: 50px;
+    justify-content: center;
+}
+.cart-1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 220px;
+    box-shadow: 10px 10px 10px gray;
+}
+.cart-2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 220px;
+    box-shadow: 10px 10px 10px gray;
+}
+.cart-3{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 220px;
+    box-shadow: 10px 10px 10px gray;
+}
+.PH1{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    border-radius: 10px;
+}
+.PH2{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    border-radius: 10px;
+}
+.PART-2{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    
+}
+.PH3{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    border-radius: 10px;
+}
+.PH4{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    border-radius: 10px;
+}
+.PART-3{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.section-1{
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.name{
+    width: 300px;
+    height: 30px;
+}
+.email{
+    width: 300px;
+    height: 30px;
+}
+.message{
+    width: 610px;
+    height: 30px;
+}
+.papa{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.send{
+    width: 100px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+.foter{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
